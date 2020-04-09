@@ -1,4 +1,3 @@
-# Project Proposal - Team pika-pika
 
 The Airavata MFT project focuses on file transfer across multiple cloud providers in a secure way in chunks. It brings up a framework that helps Airavata to transfer user job data from his data store to the HPC Clusters. 
 
