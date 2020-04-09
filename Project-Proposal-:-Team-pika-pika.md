@@ -1,5 +1,5 @@
 
-The Airavata MFT project focuses on file transfer across multiple cloud providers in a secure way in chunks. It brings up a framework that helps Airavata to transfer user job data from his data store to the HPC Clusters. 
+The Airavata MFT project focuses on file transfer across multiple cloud providers in a secure way in chunks. It brings up a framework that helps Airavata to transfer user data from one data store to another. 
 
 ## Problem statement
 
@@ -11,7 +11,7 @@ We plan on making the system more usable by exposing an API, through which users
 
 Also, to enable fault tolerance and scalability we look to provide the service in a distributed environment.
 
-We plan to extend the functionality of MFT by bringing up support for other protocols.
+Finally we plan to extend the functionality of MFT by bringing up support for other protocols.
 
 ## Implementation plan
 ## Phase 1
@@ -20,11 +20,11 @@ We plan to expose the user API by developing an API gateway that provides HTTP/R
 
 ## Phase 2
 
-After that, we plan to add protocols for transferring files between HPC clients such as Azure, Google Cloud Storage, etc which the current system lacks.
+After that, we plan to add protocols for transferring files between other HPC clients such as Azure, Google Cloud Storage, etc which the current system lacks.
 
 ## Phase 3
 
-We plan to then deploy the system in an orchestration environment such as Kubernetes. On top of that, we plan to explore different service mesh technologies and use the one which is best suited for the current MFT architecture.
+We plan to then deploy the system in an orchestration environment such as Kubernetes. On top of that, we plan to explore different service mesh providers and use the one which is best suited for the current MFT architecture.
 
 ## Extra Communication Links
 
@@ -35,4 +35,3 @@ We plan to then deploy the system in an orchestration environment such as Kubern
 [Resource and Secret Service Backend](https://lists.apache.org/thread.html/rd7c21f388be5404b77fb56398dacca47afca3de1b37db165b5d8a6da%40%3Cdev.airavata.apache.org%3E)
 
 [MFT - GCS/AWS Support](https://lists.apache.org/thread.html/rc0fadd042b9d604e1130feb29ee6c8afd591b20e2978e612717f3e0f%40%3Cdev.airavata.apache.org%3E)
-
