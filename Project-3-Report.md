@@ -26,3 +26,18 @@ We regularly communicated with the Airavata developer community regarding doubts
 6) https://lists.apache.org/thread.html/rd7c21f388be5404b77fb56398dacca47afca3de1b37db165b5d8a6da%40%3Cdev.airavata.apache.org%3E
 7) https://lists.apache.org/thread.html/r6564088c48d20b556be95b930dd1cab946dc8ba073cd445a8f2c9a70%40%3Cdev.airavata.apache.org%3E
 8) https://lists.apache.org/thread.html/ra5c9c440a14cc9b6134f3261447e52390d0d7c9dfe93338141e708f7%40%3Cdev.airavata.apache.org%3E
+
+## **Methodology**
+How did you investigate the problem? 
+
+## **Implementation**
+Describe how you implemented your solution. Provide links to your GitHub contributions.
+
+## **Evaluation**
+How did you evaluate your problem? Provide documentation that allows graders to reproduce your evaluations.
+
+## **Conclusions and Outcomes**
+What did you conclude based on your evaluations? How do you objectively substantiate your conclusions?  Negative conclusions are acceptable if properly substantiated.
+
+## **Team Member Contributions**
+Summarize what each team member contributed. Each team member should list git commits, issues, pull requests, and discussion list posts to substantiate effort. 
