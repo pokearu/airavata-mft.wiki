@@ -7,9 +7,6 @@ Furthermore, it was not deployed in a distributed environment to enable better s
 
 Initially, when we started, we aimed at making MFT a standalone system and add new transport provider support to the project. We did look into the design of the project and how it could be extended to be deployed in the cloud environment. However, since multiple teams were focusing on the same problem, we decided to focus on adding new protocol support, testing, and henceforth finding issues in the quickly evolving environment of MFT.
 
-
-Furthermore, we identified several bugs and reported them to the Airavata community in order to make the project more robust and reliable. We did look into the design of the project and how it could be extended to be deployed in the cloud environment. However, since multiple teams were focusing on the same problem, we decided to direct our focus on adding new protocol support, testing, and henceforth finding issues in the quickly evolving environment of MFT.
-
 ## **Problem Statement Development**
 
 We regularly communicated with the Airavata developer community regarding doubts about our contributions and also reporting the issues we found with the existing codebase. The following are the links to the communication between the pika-pika team and the developer community.
@@ -77,3 +74,6 @@ Summarize what each team member contributed. Each team member should list git co
 
 Hence, we provided support for Dropbox transport and identified a qualitative issue with file transfer in the mft-core module. 
 We also worked with the Airavata developer community to create a design document to give developers a good understanding of how to add a new transport provider support to MFT.
+
+Furthermore, we identified several bugs and reported them to the Airavata community in order to make the project more robust and reliable. We did look into the design of the project and how it could be extended to be deployed in the cloud environment. However, since multiple teams were focusing on the same problem, we decided to direct our focus on adding new protocol support, testing, and henceforth finding issues in the quickly evolving environment of MFT.
+
