@@ -63,12 +63,17 @@ We evaluated the problem by testing our implementation by transferring to and fr
 
 ## **Conclusions and Outcomes**
 
-In conclusion, we were successfully able to integrate two new Transport protocols. As a positive outcome we got an opportunity to work on a rapidly evolving open source project, understand its design and purpose.
-
-What did you conclude based on your evaluations? How do you objectively substantiate your conclusions?  Negative conclusions are acceptable if properly substantiated.
+In conclusion, we were successfully able to integrate two new Transport protocols and find out some issues to qualitatively improve the project codebase. As a positive outcome, we got an opportunity to work on a rapidly evolving open source project, and understand its design and purpose. On the contrary, though we explored about orchestration platforms and service mesh, we were not able to carry out the phase 3 of the proposed project plan to deploy and integrate the system in a distributed environment. 
 
 ## **Team Member Contributions**
 Summarize what each team member contributed. Each team member should list git commits, issues, pull requests, and discussion list posts to substantiate effort. 
+
+As a team, we had an evenly distributed contribution across the two pull requests. To list out the contributions made by the team, here are the links:
+
+1) https://github.com/apache/airavata-mft/pull/6
+
+2) https://github.com/apache/airavata-mft/pull/9
+
 
 
 <... API gateway work for testing the working of MFT and which was used by fellow classmates to get a better insight into the project. Also mention the standalone factor here....>
