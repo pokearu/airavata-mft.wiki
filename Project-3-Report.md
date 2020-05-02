@@ -62,6 +62,9 @@ We also contributed to the design document that elaborates further on how to int
 We evaluated the problem by testing our implementation by transferring to and fro between our newly integrated transport with the existing protocols. We ensured that we rebase our forked repository before integrating any of our changes. This way, we ensure that we integrate our code without bringing any new issues into the existing codebase and have integration testing in the process.
 
 ## **Conclusions and Outcomes**
+
+In conclusion, we were successfully able to integrate two new Transport protocols. As a positive outcome we got an opportunity to work on a rapidly evolving open source project, understand its design and purpose.
+
 What did you conclude based on your evaluations? How do you objectively substantiate your conclusions?  Negative conclusions are acceptable if properly substantiated.
 
 ## **Team Member Contributions**
