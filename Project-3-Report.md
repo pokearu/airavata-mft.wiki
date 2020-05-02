@@ -31,7 +31,7 @@ Due to the prompt response of the developer community, we were able to successfu
 
 ## **Methodology**
 
-* We started with understanding the codebase and testing the existing transport protocols. We were able to achieve this mailing in the apache dev community and eventually by setting up the project in our local development environment. 
+* We started with understanding the codebase and testing the existing transport protocols. We were able to achieve this by mailing in the apache dev community and eventually by setting up the project in our local development environment. 
 
 * We had a look at the previous contributions to the project to get an understanding of the changes required to integrate a new transport protocol.
 
